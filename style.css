@@ -1188,4 +1188,29 @@ background:
         font-size: 0.8rem;
     }
 }
+/* Credentials directly beneath graduate title */
+.hero-profile-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.hero-profile-info .hero-credentials {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    margin: 12px 0 0;
+}
+
+.hero-profile-info .hero-credential {
+    font-size: 0.82rem;
+    gap: 8px;
+}
+
+.hero-profile-info .hero-credential svg {
+    width: 17px;
+    height: 17px;
+    min-width: 17px;
+}
 
