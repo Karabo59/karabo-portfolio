@@ -1002,4 +1002,22 @@ background:
     transition: width 0.08s linear;
     box-shadow: 0 0 10px rgba(56, 189, 248, 0.5);
 }
+/* Project card hover effects */
+.project-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    border-color: #38bdf8;
+    box-shadow: 0 12px 30px rgba(56, 189, 248, 0.15);
+}
+
+.project-card a {
+    transition: color 0.3s ease;
+}
+
+.project-card a:hover {
+    color: #38bdf8;
+}
 
