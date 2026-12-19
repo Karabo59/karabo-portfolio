@@ -186,3 +186,35 @@ if (cursorGlow) {
         cursorGlow.classList.remove("visible");
     });
 }
+/* =====================================
+   HERO INTRO TYPING EFFECT
+===================================== */
+
+const heroIntro = document.getElementById("heroIntro");
+
+if (heroIntro) {
+    const originalText = heroIntro.textContent
+        .replace(/\s+/g, " ")
+        .trim();
+
+    if (prefersReducedMotion) {
+        heroIntro.textContent = originalText;
+    } else {
+        heroIntro.textContent = "";
+        heroIntro.classList.add("typing");
+
+        let characterIndex = 0;
+
+        function typeIntroduction() {
+            if (characterIndex < originalText.length) {
+                heroIntro.textContent += originalText.charAt(characterIndex);
+                characterIndex++;
+                setTimeout(typeIntroduction, 35);
+            } else {
+                heroIntro.classList.remove("typing");
+            }
+        }
+
+        typeIntroduction();
+    }
+}

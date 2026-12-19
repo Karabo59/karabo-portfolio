@@ -1245,4 +1245,76 @@ background:
     stroke-linecap: round;
     stroke-linejoin: round;
 }
+/* =====================================
+   DESKTOP HORIZONTAL NAVIGATION
+===================================== */
+
+@media screen and (min-width: 993px) {
+
+    .site-nav {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        gap: 25px;
+    }
+
+    .site-nav .logo {
+        white-space: nowrap;
+        font-size: 0.95rem;
+        letter-spacing: 1px;
+    }
+
+    /* Hide hamburger on desktop */
+    .site-nav .menu-toggle {
+        display: none !important;
+    }
+
+    /* Display navigation links horizontally */
+    .site-nav .nav-links {
+        position: static !important;
+        display: flex !important;
+        flex-direction: row !important;
+        align-items: center;
+        justify-content: flex-end;
+        gap: clamp(14px, 1.6vw, 25px);
+        width: auto !important;
+        margin: 0;
+        padding: 0;
+        background: transparent !important;
+        border: none !important;
+        box-shadow: none !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        transform: none !important;
+    }
+
+    .site-nav .nav-links li {
+        list-style: none;
+        flex-shrink: 0;
+    }
+
+    .site-nav .nav-links a {
+        white-space: nowrap;
+        font-size: 0.88rem;
+    }
+}
+/* Hero introduction typing cursor */
+.hero-description.typing::after {
+    content: "";
+    display: inline-block;
+    width: 2px;
+    height: 1em;
+    margin-left: 4px;
+    background: #38bdf8;
+    vertical-align: -2px;
+    animation: typingBlink 0.8s steps(1) infinite;
+}
+
+@keyframes typingBlink {
+    50% {
+        opacity: 0;
+    }
+}
 
