@@ -698,6 +698,9 @@ background:
     gap: 15px;
     margin-bottom: 25px;
 }
+.hero-profile img {
+    flex-shrink: 0;
+}
 
 .profile-picture {
     width: 75px;
