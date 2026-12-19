@@ -984,5 +984,22 @@ background:
         transition: none;
     }
 }
+/* Scroll Progress Bar */
 
+.scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 3px;
+    background: linear-gradient(
+        90deg,
+        #0284c7,
+        #38bdf8,
+        #7dd3fc
+    );
+    z-index: 2000;
+    transition: width 0.08s linear;
+    box-shadow: 0 0 10px rgba(56, 189, 248, 0.5);
+}
 
