@@ -175,8 +175,7 @@ window.addEventListener("load", () => {
 
 const cursorGlow = document.getElementById("cursorGlow");
 
-if (cursorGlow && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
-
+if (cursorGlow) {
     document.addEventListener("mousemove", event => {
         cursorGlow.style.left = `${event.clientX}px`;
         cursorGlow.style.top = `${event.clientY}px`;
@@ -185,9 +184,5 @@ if (cursorGlow && window.matchMedia("(hover: hover) and (pointer: fine)").matche
 
     document.addEventListener("mouseleave", () => {
         cursorGlow.classList.remove("visible");
-    });
-
-    document.addEventListener("mouseenter", () => {
-        cursorGlow.classList.add("visible");
     });
 }
