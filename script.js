@@ -169,3 +169,25 @@ window.addEventListener("load", () => {
         }, 700);
     }
 });
+/* =====================================
+   CUSTOM CURSOR GLOW
+===================================== */
+
+const cursorGlow = document.getElementById("cursorGlow");
+
+if (cursorGlow && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+
+    document.addEventListener("mousemove", event => {
+        cursorGlow.style.left = `${event.clientX}px`;
+        cursorGlow.style.top = `${event.clientY}px`;
+        cursorGlow.classList.add("visible");
+    });
+
+    document.addEventListener("mouseleave", () => {
+        cursorGlow.classList.remove("visible");
+    });
+
+    document.addEventListener("mouseenter", () => {
+        cursorGlow.classList.add("visible");
+    });
+}

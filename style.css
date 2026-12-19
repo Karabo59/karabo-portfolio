@@ -1116,4 +1116,38 @@ background:
         transition: none;
     }
 }
+/* =====================================
+   CUSTOM CURSOR GLOW
+===================================== */
+
+.cursor-glow {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(56, 189, 248, 0.13) 0%,
+        rgba(56, 189, 248, 0.05) 45%,
+        transparent 70%
+    );
+    pointer-events: none;
+    z-index: 9998;
+    transform: translate(-50%, -50%);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.cursor-glow.visible {
+    opacity: 1;
+}
+
+/* Disable the effect on touch devices */
+@media (hover: none), (pointer: coarse) {
+    .cursor-glow {
+        display: none;
+    }
+}
 
