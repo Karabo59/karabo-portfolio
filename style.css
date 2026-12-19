@@ -1213,4 +1213,36 @@ background:
     height: 17px;
     min-width: 17px;
 }
+/* Hero academic credentials */
+.hero-profile-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.hero-profile-info .hero-credentials {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-top: 12px;
+}
+
+.hero-credential {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #aabbd0;
+    font-size: 0.82rem;
+}
+
+.hero-credential svg {
+    width: 17px !important;
+    height: 17px !important;
+    min-width: 17px;
+    fill: none !important;
+    stroke: #38bdf8 !important;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
 
