@@ -116,3 +116,43 @@ window.addEventListener("scroll", updateScrollProgress, {
 window.addEventListener("resize", updateScrollProgress);
 
 updateScrollProgress();
+/* =====================================
+   ACTIVE NAVIGATION ON SCROLL
+===================================== */
+
+const sections = document.querySelectorAll(
+    "#home, #about, #skills, #projects, #education, #contact"
+);
+
+const navLinks = document.querySelectorAll("#primaryNav a");
+
+const activeSectionObserver = new IntersectionObserver(
+    entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                const currentId = entry.target.getAttribute("id");
+
+                navLinks.forEach(link => {
+                    const isActive =
+                        link.getAttribute("href") === `#${currentId}`;
+
+                    link.classList.toggle("active", isActive);
+
+                    if (isActive) {
+                        link.setAttribute("aria-current", "location");
+                    } else {
+                        link.removeAttribute("aria-current");
+                    }
+                });
+            }
+        });
+    },
+    {
+        threshold: 0,
+        rootMargin: "-25% 0px -65% 0px"
+    }
+);
+
+sections.forEach(section => {
+    activeSectionObserver.observe(section);
+});
