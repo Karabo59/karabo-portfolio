@@ -1317,4 +1317,15 @@ background:
         opacity: 0;
     }
 }
+/* Enable desktop navigation clicks */
+@media screen and (min-width: 993px) {
+    .site-nav .nav-links {
+        pointer-events: auto !important;
+    }
+
+    .site-nav .nav-links a {
+        pointer-events: auto !important;
+        cursor: pointer;
+    }
+}
 
