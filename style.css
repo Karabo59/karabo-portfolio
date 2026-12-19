@@ -1036,4 +1036,84 @@ background:
     background: #38bdf8;
     border-radius: 2px;
 }
+/* =====================================
+   PORTFOLIO PRELOADER
+===================================== */
+
+.preloader {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: #07111f;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: opacity 0.6s ease, visibility 0.6s ease;
+}
+
+.preloader-logo {
+    font-size: 3rem;
+    font-weight: 800;
+    letter-spacing: -2px;
+    color: #ffffff;
+    animation: logoPulse 1s ease-in-out infinite alternate;
+}
+
+.preloader-logo span {
+    color: #38bdf8;
+}
+
+.preloader-line {
+    width: 110px;
+    height: 3px;
+    margin-top: 20px;
+    background: rgba(56, 189, 248, 0.15);
+    overflow: hidden;
+    border-radius: 10px;
+    position: relative;
+}
+
+.preloader-line::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: #38bdf8;
+    transform: translateX(-100%);
+    animation: loadingLine 1s ease-in-out infinite;
+}
+
+.preloader.hide {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+@keyframes logoPulse {
+    from {
+        opacity: 0.65;
+        transform: scale(0.97);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes loadingLine {
+    to {
+        transform: translateX(100%);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .preloader-logo,
+    .preloader-line::after {
+        animation: none;
+    }
+
+    .preloader {
+        transition: none;
+    }
+}
 

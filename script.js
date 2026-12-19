@@ -156,3 +156,16 @@ const activeSectionObserver = new IntersectionObserver(
 sections.forEach(section => {
     activeSectionObserver.observe(section);
 });
+/* =====================================
+   PRELOADER
+===================================== */
+
+const preloader = document.getElementById("preloader");
+
+window.addEventListener("load", () => {
+    if (preloader) {
+        setTimeout(() => {
+            preloader.classList.add("hide");
+        }, 700);
+    }
+});
