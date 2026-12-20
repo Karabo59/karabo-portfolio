@@ -2000,4 +2000,155 @@ background:
     }
 }
 
+/* =====================================
+   QUANTUM LIGHT SENSING SMART WINDOW
+===================================== */
+
+.smart-window-card {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    align-items: center;
+    gap: 32px;
+    padding: 30px;
+    background: linear-gradient(145deg, #172b43, #101827);
+    border: 1px solid rgba(56, 189, 248, 0.25);
+    transition: transform 0.3s ease, border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.smart-window-card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+    box-shadow: 0 12px 30px rgba(56, 189, 248, 0.1);
+}
+
+/* Image gallery */
+
+.smart-window-gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    min-width: 0;
+}
+
+.smart-window-gallery figure {
+    position: relative;
+    margin: 0;
+    overflow: hidden;
+    border-radius: 10px;
+    border: 1px solid #293d56;
+    background: #0b1422;
+}
+
+.smart-window-main-image img {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+}
+
+.smart-window-supporting-images {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.smart-window-supporting-images img {
+    display: block;
+    width: 100%;
+    height: 155px;
+    object-fit: contain;
+}
+
+.smart-window-gallery figure img {
+    transition: transform 0.4s ease;
+}
+
+.smart-window-gallery figure:hover img {
+    transform: scale(1.035);
+}
+
+/* Image captions */
+
+.smart-window-gallery figcaption {
+    padding: 9px 12px;
+    color: #7dd3fc;
+    background: rgba(7, 17, 31, 0.94);
+    border-top: 1px solid rgba(56, 189, 248, 0.2);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* Project information */
+
+.smart-window-card .project-info h3 {
+    margin: 16px 0;
+    font-size: clamp(1.4rem, 2.3vw, 1.9rem);
+}
+
+.smart-window-card .project-info p {
+    margin-bottom: 16px;
+    font-size: 0.93rem;
+    line-height: 1.8;
+}
+
+.smart-window-card .project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 22px;
+}
+
+.smart-window-card .project-tech span {
+    padding: 7px 11px;
+    color: #7dd3fc;
+    background: rgba(56, 189, 248, 0.08);
+    border: 1px solid rgba(56, 189, 248, 0.2);
+    border-radius: 6px;
+    font-size: 0.78rem;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+    .smart-window-card {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .smart-window-main-image img {
+        height: 340px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .smart-window-card {
+        padding: 18px;
+    }
+
+    .smart-window-main-image img {
+        height: 240px;
+    }
+
+    .smart-window-supporting-images {
+        gap: 9px;
+    }
+
+    .smart-window-supporting-images img {
+        height: 120px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .smart-window-card,
+    .smart-window-gallery figure img {
+        transition: none;
+    }
+}
+
+
 
