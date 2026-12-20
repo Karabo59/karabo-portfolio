@@ -1842,5 +1842,137 @@ background:
     }
 }
 
+/* =====================================
+   FEATURED ESP32 ROBOT PROJECT
+===================================== */
+
+.project-card-featured {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    align-items: center;
+    gap: 35px;
+    padding: 30px;
+    border-color: rgba(56, 189, 248, 0.35);
+    background: linear-gradient(145deg, #172b43, #101827);
+}
+
+/* Project photograph */
+
+.project-card-featured .project-image {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 12px;
+    border: 1px solid #293d56;
+}
+
+.project-card-featured .project-image img {
+    display: block;
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.project-card-featured:hover .project-image img {
+    transform: scale(1.04);
+}
+
+/* Project image label */
+
+.project-image-label {
+    position: absolute;
+    left: 15px;
+    bottom: 15px;
+    padding: 9px 13px;
+    color: #7dd3fc;
+    background: rgba(7, 17, 31, 0.88);
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    border-radius: 5px;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+/* Project information */
+
+.project-card-featured .project-info h3 {
+    margin: 16px 0;
+    font-size: clamp(1.5rem, 2.5vw, 2rem);
+}
+
+.project-card-featured .project-info p {
+    margin-bottom: 16px;
+    font-size: 0.94rem;
+    line-height: 1.8;
+}
+
+/* Technologies */
+
+.project-card-featured .project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin: 22px 0;
+}
+
+.project-card-featured .project-tech span {
+    padding: 7px 11px;
+    color: #7dd3fc;
+    background: rgba(56, 189, 248, 0.08);
+    border: 1px solid rgba(56, 189, 248, 0.2);
+    border-radius: 6px;
+    font-size: 0.78rem;
+}
+
+/* GitHub link */
+
+.project-card-featured .project-link {
+    margin-top: 8px;
+    border-color: #38bdf8;
+    color: #38bdf8;
+}
+
+.project-card-featured .project-link:hover {
+    background: #0284c7;
+    color: #ffffff;
+}
+
+/* Tablet layout */
+
+@media (max-width: 900px) {
+    .project-card-featured {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .project-card-featured .project-image img {
+        height: 340px;
+    }
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+    .project-card-featured {
+        padding: 18px;
+    }
+
+    .project-card-featured .project-image img {
+        height: 240px;
+    }
+
+    .project-card-featured .project-info h3 {
+        font-size: 1.45rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .project-card-featured .project-image img {
+        transition: none;
+    }
+}
+
 
 
