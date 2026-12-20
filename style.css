@@ -1751,4 +1751,96 @@ background:
     }
 }
 
+/* =====================================
+   CONTACT SECTION ENHANCEMENTS
+===================================== */
+
+.contact-link-card {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center;
+    gap: 16px !important;
+    text-decoration: none;
+    padding: 20px !important;
+    border: 1px solid #26364d;
+    border-radius: 10px;
+    background: #101827;
+    transition: all 0.3s ease;
+}
+
+.contact-link-card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+    box-shadow: 0 10px 25px rgba(56, 189, 248, 0.12);
+}
+
+.contact-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 46px;
+    height: 46px;
+    border-radius: 10px;
+    background: rgba(56, 189, 248, 0.09);
+}
+
+.contact-icon svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: #38bdf8;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.contact-link-info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1;
+    min-width: 0;
+}
+
+.contact-link-info strong {
+    color: #38bdf8;
+    font-size: 0.95rem;
+}
+
+.contact-link-info > span {
+    color: #cbd5e1;
+    font-size: 0.9rem;
+    overflow-wrap: anywhere;
+}
+
+.contact-arrow {
+    color: #38bdf8;
+    font-size: 1.2rem;
+    transition: transform 0.3s ease;
+}
+
+.contact-link-card:hover .contact-arrow {
+    transform: translate(3px, -3px);
+}
+
+.contact-link-card:focus-visible {
+    outline: 2px solid #38bdf8;
+    outline-offset: 4px;
+}
+
+.contact-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .contact-link-card,
+    .contact-arrow {
+        transition: none;
+    }
+}
+
+
 
